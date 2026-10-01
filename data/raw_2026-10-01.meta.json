@@ -1,0 +1,38 @@
+{
+  "target_date": "2026-10-01",
+  "since_days": 14,
+  "generated_at": "2026-10-01T04:08:47",
+  "offline": false,
+  "sources": {
+    "fda": {
+      "ok": true,
+      "count": 45
+    },
+    "ema": {
+      "ok": true,
+      "count": 90
+    },
+    "tfda": {
+      "ok": true,
+      "count": 10
+    },
+    "openfda": {
+      "ok": true,
+      "enriched": 11
+    },
+    "clinicaltrials": {
+      "ok": true,
+      "enriched": 23
+    },
+    "pubmed": {
+      "ok": true,
+      "enriched": 40
+    }
+  },
+  "counts": {
+    "raw": 145,
+    "in_window": 95,
+    "groups": 85,
+    "http_requests": 95
+  }
+}
